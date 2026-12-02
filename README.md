@@ -2,7 +2,7 @@
 
 I'm a full-stack developer and founder of [Umbrella Labs](https://umbrella.com.uz/), focused on building web and mobile apps.
 
-[Portfolio](https://ibo-umbrel.netlify.app/) · [Telegram](https://t.me/IboUmbrel) · [Discord](https://discord.com/users/nonamecrafts)
+[Portfolio](https://ibo-umbrel.github.io/) · [Telegram](https://t.me/IboUmbrel) · [Discord](https://discord.com/users/nonamecrafts)
 
 ## Tech stack
 

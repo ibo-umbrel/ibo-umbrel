@@ -1,15 +1,7 @@
-# Hi, I'm Ibrohimjon
+### Hi, I'm Ibrohimjon
 
-I'm a full-stack developer and founder of [Umbrella Labs](https://umbrella.com.uz/), focused on building web and mobile apps.
+Full-stack developer and founder of [Umbrella Labs](https://umbrella.com.uz/), building web, mobile, backend, browser extension, and Telegram automation products.
 
-[Portfolio](https://ibo-umbrel.github.io/) · [Telegram](https://t.me/IboUmbrel) · [Discord](https://discord.com/users/nonamecrafts)
+**Stack:** JavaScript · TypeScript · Java · Python · React · Next.js · Astro · React Native · Expo · Node.js · Express.js · Spring Boot · FastAPI · Tauri · Supabase · Firebase · PostgreSQL · Unity · Unreal Engine · Blender
 
-## Tech stack
-
-TypeScript · Node.js · Express · React · React Native · Expo · PostgreSQL
-
-## GitHub stats
-
-![GitHub contribution totals and streaks for IBO-Umbrel](https://streak-stats.demolab.com/?user=IBO-Umbrel)
-
-[View my GitHub activity](https://github.com/IBO-Umbrel#contribution-activity)
+[Portfolio](https://ibo-umbrel.github.io/) · [Resume](https://ibo-umbrel.github.io/resume/) · [Email](mailto:ibo.umbrel@proton.me) · [YouTube](https://www.youtube.com/@IBO-Umbrel) · [X](https://x.com/IBO_Umbrel) · [Instagram](https://www.instagram.com/ibo_umbrel/) · [Telegram](https://t.me/IboUmbrel) · [Discord](https://discord.gg/CUwsEqYxcX) · [Patreon](https://www.patreon.com/cw/IBO_Umbrel) · [itch.io](https://iboumbrel.itch.io/)
